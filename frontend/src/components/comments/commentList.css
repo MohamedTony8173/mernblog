@@ -1,0 +1,71 @@
+.comment-list {
+    padding: 5;
+    border: 4px;
+    margin: 10px 0;
+}
+
+.comment-list-count {
+    font-size: 30px;
+    color: var(--dark-color);
+    border-bottom: 1px solid var(--gray-color);
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.comment-item {
+    padding: 8px;
+    border: 1px solid var(--gray-color);
+    border-radius: 4px;
+    margin-top: 16px;
+}
+
+.comment-item-info {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.comment-user-info {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-transform: capitalize;
+}
+
+.comment-item-time {
+    font-size: 16px;
+    color: var(--pumpkin-color);
+}
+
+.comment-item-text {
+    padding: 10px;
+    color: var(--dark-color);
+}
+
+.comment-item-icon-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.edit,
+.trash {
+    cursor: pointer;
+}
+
+.edit {
+    color: var(--green-color)
+}
+
+.trash {
+    color: var(--red-color)
+}
+
+.line {
+    width: 2px;
+    height: 20px;
+    background: #4a5568;
+    display: block;
+    border: 1px solid;
+}
